@@ -1,0 +1,1 @@
+"""naehbud - Stoffverwaltung & parametrische Schnittmuster."""

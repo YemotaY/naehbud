@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.env
+
+# Lokale Daten - NICHT committen
+naehbud.sqlite3
+naehbud.sqlite3-journal
+*.sqlite3
+.naehbud/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build/Dist
+build/
+dist/
+*.egg-info/
